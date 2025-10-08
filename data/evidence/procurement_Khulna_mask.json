@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Dhaka Masks Co",
+    "address": "Dhaka, Bangladesh",
+    "phone": NaN,
+    "source": "mock_ingestion",
+    "record_version": "v1.0"
+  },
+  {
+    "name": "Chattogram Masks Co",
+    "address": "Chattogram, Bangladesh",
+    "phone": NaN,
+    "source": "mock_ingestion",
+    "record_version": "v1.0"
+  },
+  {
+    "name": "Khulna Ppe Supplies",
+    "address": "Khulna, Bangladesh",
+    "phone": NaN,
+    "source": "mock_ingestion",
+    "record_version": "v1.0"
+  }
+]

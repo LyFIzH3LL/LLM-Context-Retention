@@ -1,0 +1,4 @@
+name,address,phone,source,record_version
+Sunrise High School,"Dhaka, Bangladesh",0111111111,mock_ingestion,v1.0
+Green Valley Academy,"Chattogram, Bangladesh",0222222222,mock_ingestion,v1.0
+City Central School,"Khulna, Bangladesh",0333333333,mock_ingestion,v1.0

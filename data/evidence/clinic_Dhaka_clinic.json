@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Green Life Clinic",
+    "address": "Dhaka, Bangladesh",
+    "phone": 1700000000,
+    "source": "mock_ingestion",
+    "record_version": "v1.0"
+  }
+]
