@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Sunrise High School",
+    "address": "Dhaka, Bangladesh",
+    "phone": 111111111,
+    "source": "mock_ingestion",
+    "record_version": "v1.0"
+  },
+  {
+    "name": "City Central School",
+    "address": "Khulna, Bangladesh",
+    "phone": 333333333,
+    "source": "mock_ingestion",
+    "record_version": "v1.0"
+  }
+]

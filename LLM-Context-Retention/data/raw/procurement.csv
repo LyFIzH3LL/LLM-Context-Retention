@@ -1,0 +1,4 @@
+name,address,phone,source,record_version
+Dhaka Masks Co,"Dhaka, Bangladesh",0777777777,mock_ingestion,v1.0
+Chattogram Masks Co,"Chattogram, Bangladesh",0888888888,mock_ingestion,v1.0
+Khulna PPE Supplies,"Khulna, Bangladesh",0999999999,mock_ingestion,v1.0

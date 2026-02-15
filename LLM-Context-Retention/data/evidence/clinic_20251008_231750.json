@@ -1,0 +1,27 @@
+{
+    "answer": "Green Life Clinic | Dhaka, Bangladesh | 1700000000\nCitycare Medical | Chattogram, Bangladesh | 1800000000\nMeditrust Hospital | Khulna, Bangladesh | 1900000000",
+    "sources": [
+        {
+            "name": "Green Life Clinic",
+            "address": "Dhaka, Bangladesh",
+            "phone": 1700000000,
+            "source": "mock_ingestion",
+            "record_version": "v1.0"
+        },
+        {
+            "name": "Citycare Medical",
+            "address": "Chattogram, Bangladesh",
+            "phone": 1800000000,
+            "source": "mock_ingestion",
+            "record_version": "v1.0"
+        },
+        {
+            "name": "Meditrust Hospital",
+            "address": "Khulna, Bangladesh",
+            "phone": 1900000000,
+            "source": "mock_ingestion",
+            "record_version": "v1.0"
+        }
+    ],
+    "timestamp": "20251008_231750"
+}
