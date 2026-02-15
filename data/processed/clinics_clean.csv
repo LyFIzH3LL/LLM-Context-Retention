@@ -1,0 +1,4 @@
+name,address,phone,source,record_version
+Green Life Clinic,"Dhaka, Bangladesh",1700000000,mock_ingestion,v1.0
+Citycare Medical,"Chattogram, Bangladesh",1800000000,mock_ingestion,v1.0
+Meditrust Hospital,"Khulna, Bangladesh",1900000000,mock_ingestion,v1.0
